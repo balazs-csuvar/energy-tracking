@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T08:34",
+ "updated": "2026-12-02T01:01",
  "first": "2026-09-11",
- "last": "2026-11-14T08:08",
+ "last": "2026-12-02T00:54",
  "days": [
   {
    "date": "2026-09-12",
@@ -289,7 +289,7 @@
    "dhw_max": 46.0,
    "temp_c": 12.9,
    "elec_total": 20.81,
-   "elec_hp": 15.44
+   "elec_hp": 16.22
   },
   {
    "date": "2026-10-08",
@@ -304,7 +304,7 @@
    "dhw_max": 46.0,
    "temp_c": 10.4,
    "elec_total": 30.51,
-   "elec_hp": 25.14
+   "elec_hp": 25.92
   },
   {
    "date": "2026-10-09",
@@ -319,7 +319,7 @@
    "dhw_max": 46.2,
    "temp_c": 15.3,
    "elec_total": 16.61,
-   "elec_hp": 11.23
+   "elec_hp": 12.01
   },
   {
    "date": "2026-10-10",
@@ -334,7 +334,7 @@
    "dhw_max": 46.1,
    "temp_c": 11.5,
    "elec_total": 27.28,
-   "elec_hp": 21.91
+   "elec_hp": 22.69
   },
   {
    "date": "2026-10-11",
@@ -349,7 +349,7 @@
    "dhw_max": 68.3,
    "temp_c": 11.2,
    "elec_total": 33.3,
-   "elec_hp": 27.93
+   "elec_hp": 28.71
   },
   {
    "date": "2026-10-12",
@@ -364,7 +364,7 @@
    "dhw_max": 46.3,
    "temp_c": 14.7,
    "elec_total": 18.81,
-   "elec_hp": 13.44
+   "elec_hp": 14.22
   },
   {
    "date": "2026-10-13",
@@ -379,7 +379,7 @@
    "dhw_max": 46.6,
    "temp_c": 16.8,
    "elec_total": 16.22,
-   "elec_hp": 10.85
+   "elec_hp": 11.63
   },
   {
    "date": "2026-10-14",
@@ -394,7 +394,7 @@
    "dhw_max": 46.6,
    "temp_c": 13.9,
    "elec_total": 20.44,
-   "elec_hp": 15.07
+   "elec_hp": 15.85
   },
   {
    "date": "2026-10-15",
@@ -409,7 +409,7 @@
    "dhw_max": 46.4,
    "temp_c": 17.2,
    "elec_total": 13.66,
-   "elec_hp": 8.29
+   "elec_hp": 9.07
   },
   {
    "date": "2026-10-16",
@@ -424,7 +424,7 @@
    "dhw_max": 46.4,
    "temp_c": 12.9,
    "elec_total": 26.13,
-   "elec_hp": 20.76
+   "elec_hp": 21.54
   },
   {
    "date": "2026-10-17",
@@ -439,7 +439,7 @@
    "dhw_max": 46.3,
    "temp_c": 9.4,
    "elec_total": 34.89,
-   "elec_hp": 29.52
+   "elec_hp": 30.3
   },
   {
    "date": "2026-10-18",
@@ -454,7 +454,7 @@
    "dhw_max": 70.4,
    "temp_c": 9.8,
    "elec_total": 39.11,
-   "elec_hp": 33.74
+   "elec_hp": 34.52
   },
   {
    "date": "2026-10-19",
@@ -469,7 +469,7 @@
    "dhw_max": 46.7,
    "temp_c": 10.5,
    "elec_total": 28.07,
-   "elec_hp": 22.7
+   "elec_hp": 23.48
   },
   {
    "date": "2026-10-20",
@@ -484,7 +484,7 @@
    "dhw_max": 46.6,
    "temp_c": 11.6,
    "elec_total": 26.58,
-   "elec_hp": 21.21
+   "elec_hp": 21.99
   },
   {
    "date": "2026-10-21",
@@ -499,7 +499,7 @@
    "dhw_max": 46.1,
    "temp_c": 9.7,
    "elec_total": 36.27,
-   "elec_hp": 30.9
+   "elec_hp": 31.68
   },
   {
    "date": "2026-10-22",
@@ -514,7 +514,7 @@
    "dhw_max": 46.2,
    "temp_c": 11.1,
    "elec_total": 27.67,
-   "elec_hp": 22.29
+   "elec_hp": 23.07
   },
   {
    "date": "2026-10-23",
@@ -529,7 +529,7 @@
    "dhw_max": 46.2,
    "temp_c": 10.2,
    "elec_total": 36.75,
-   "elec_hp": 31.38
+   "elec_hp": 32.16
   },
   {
    "date": "2026-10-24",
@@ -544,7 +544,7 @@
    "dhw_max": 46.3,
    "temp_c": 10.4,
    "elec_total": 33.52,
-   "elec_hp": 28.15
+   "elec_hp": 28.93
   },
   {
    "date": "2026-10-25",
@@ -559,7 +559,7 @@
    "dhw_max": 68.4,
    "temp_c": 10.5,
    "elec_total": 36.71,
-   "elec_hp": 31.34
+   "elec_hp": 32.12
   },
   {
    "date": "2026-10-28",
@@ -574,7 +574,7 @@
    "dhw_max": 46.1,
    "temp_c": 11.2,
    "elec_total": 27.31,
-   "elec_hp": 21.93
+   "elec_hp": 22.71
   },
   {
    "date": "2026-10-29",
@@ -589,7 +589,7 @@
    "dhw_max": 46.1,
    "temp_c": 11.7,
    "elec_total": 17.85,
-   "elec_hp": 12.48
+   "elec_hp": 13.26
   },
   {
    "date": "2026-10-30",
@@ -604,7 +604,7 @@
    "dhw_max": 46.7,
    "temp_c": 10.8,
    "elec_total": 30.3,
-   "elec_hp": 24.93
+   "elec_hp": 25.71
   },
   {
    "date": "2026-10-31",
@@ -619,7 +619,7 @@
    "dhw_max": 46.5,
    "temp_c": 9.7,
    "elec_total": 31.15,
-   "elec_hp": 25.78
+   "elec_hp": 26.56
   },
   {
    "date": "2026-11-01",
@@ -634,7 +634,7 @@
    "dhw_max": 69.7,
    "temp_c": 8.2,
    "elec_total": 33.41,
-   "elec_hp": 28.04
+   "elec_hp": 28.82
   },
   {
    "date": "2026-11-02",
@@ -649,7 +649,7 @@
    "dhw_max": 46.5,
    "temp_c": 9.3,
    "elec_total": 36.97,
-   "elec_hp": 31.6
+   "elec_hp": 32.38
   },
   {
    "date": "2026-11-03",
@@ -664,7 +664,7 @@
    "dhw_max": 46.2,
    "temp_c": 9.4,
    "elec_total": 30.99,
-   "elec_hp": 25.62
+   "elec_hp": 26.4
   },
   {
    "date": "2026-11-04",
@@ -679,7 +679,7 @@
    "dhw_max": 46.2,
    "temp_c": 8.9,
    "elec_total": 40.3,
-   "elec_hp": 34.93
+   "elec_hp": 35.71
   },
   {
    "date": "2026-11-05",
@@ -694,7 +694,7 @@
    "dhw_max": 46.1,
    "temp_c": 8.6,
    "elec_total": 36.87,
-   "elec_hp": 31.5
+   "elec_hp": 32.28
   },
   {
    "date": "2026-11-06",
@@ -709,7 +709,7 @@
    "dhw_max": 46.1,
    "temp_c": 7.7,
    "elec_total": 38.46,
-   "elec_hp": 33.09
+   "elec_hp": 33.87
   },
   {
    "date": "2026-11-07",
@@ -724,7 +724,7 @@
    "dhw_max": 46.1,
    "temp_c": 6.1,
    "elec_total": 49.14,
-   "elec_hp": 43.77
+   "elec_hp": 44.55
   },
   {
    "date": "2026-11-08",
@@ -739,7 +739,7 @@
    "dhw_max": 63.7,
    "temp_c": 6.3,
    "elec_total": 42.79,
-   "elec_hp": 37.42
+   "elec_hp": 38.19
   },
   {
    "date": "2026-11-09",
@@ -754,7 +754,7 @@
    "dhw_max": 46.4,
    "temp_c": 6.0,
    "elec_total": 47.57,
-   "elec_hp": 42.2
+   "elec_hp": 42.98
   },
   {
    "date": "2026-11-10",
@@ -769,7 +769,7 @@
    "dhw_max": 46.3,
    "temp_c": 7.0,
    "elec_total": 41.79,
-   "elec_hp": 36.42
+   "elec_hp": 37.19
   },
   {
    "date": "2026-11-11",
@@ -784,7 +784,7 @@
    "dhw_max": 46.1,
    "temp_c": 8.2,
    "elec_total": 34.94,
-   "elec_hp": 29.56
+   "elec_hp": 30.34
   },
   {
    "date": "2026-11-12",
@@ -799,7 +799,7 @@
    "dhw_max": 46.2,
    "temp_c": 5.2,
    "elec_total": 46.39,
-   "elec_hp": 41.02
+   "elec_hp": 41.8
   },
   {
    "date": "2026-11-13",
@@ -814,105 +814,253 @@
    "dhw_max": 46.2,
    "temp_c": 2.6,
    "elec_total": 63.15,
-   "elec_hp": 57.78
+   "elec_hp": 58.56
+  },
+  {
+   "date": "2026-11-14",
+   "heat_ch": 134.61,
+   "heat_dhw": 5.98,
+   "run_h": 19.9,
+   "starts": 4,
+   "flow_avg": 48.3,
+   "flow_max": 54.7,
+   "room_avg": 20.8,
+   "ext_avg": 2.7,
+   "dhw_max": 46.0,
+   "temp_c": 3.2,
+   "elec_total": 68.57,
+   "elec_hp": 63.98
+  },
+  {
+   "date": "2026-11-15",
+   "heat_ch": 105.26,
+   "heat_dhw": 12.24,
+   "run_h": 19.6,
+   "starts": 1,
+   "flow_avg": 45.6,
+   "flow_max": 51.9,
+   "room_avg": 20.7,
+   "ext_avg": 6.0,
+   "dhw_max": 70.1,
+   "temp_c": 6.8,
+   "elec_total": 56.6,
+   "elec_hp": 52.0
+  },
+  {
+   "date": "2026-11-16",
+   "heat_ch": 108.47,
+   "heat_dhw": 6.97,
+   "run_h": 18.4,
+   "starts": 1,
+   "flow_avg": 49.0,
+   "flow_max": 52.8,
+   "room_avg": 21.1,
+   "ext_avg": 4.1,
+   "dhw_max": 46.3,
+   "temp_c": 5.3,
+   "elec_total": 56.34,
+   "elec_hp": 51.74
+  },
+  {
+   "date": "2026-11-18",
+   "heat_ch": 84.71,
+   "heat_dhw": 9.28,
+   "run_h": 19.4,
+   "starts": 2,
+   "flow_avg": 41.9,
+   "flow_max": 45.4,
+   "room_avg": 21.0,
+   "ext_avg": 9.1,
+   "dhw_max": 46.2,
+   "temp_c": 9.7,
+   "elec_total": 31.94,
+   "elec_hp": 27.35
+  },
+  {
+   "date": "2026-11-26",
+   "heat_ch": 129.62,
+   "heat_dhw": 5.76,
+   "run_h": 18.7,
+   "starts": 2,
+   "flow_avg": 49.6,
+   "flow_max": 54.6,
+   "room_avg": 20.7,
+   "ext_avg": 3.2,
+   "dhw_max": 46.0,
+   "temp_c": 3.8,
+   "elec_total": 61.67,
+   "elec_hp": 57.08
+  },
+  {
+   "date": "2026-11-27",
+   "heat_ch": 134.85,
+   "heat_dhw": 11.1,
+   "run_h": 19.7,
+   "starts": 3,
+   "flow_avg": 49.6,
+   "flow_max": 55.7,
+   "room_avg": 20.5,
+   "ext_avg": 2.6,
+   "dhw_max": 46.3,
+   "temp_c": 3.0,
+   "elec_total": 68.25,
+   "elec_hp": 63.66
+  },
+  {
+   "date": "2026-11-28",
+   "heat_ch": 110.97,
+   "heat_dhw": 7.01,
+   "run_h": 19.6,
+   "starts": 1,
+   "flow_avg": 46.8,
+   "flow_max": 50.6,
+   "room_avg": 20.5,
+   "ext_avg": 6.1,
+   "dhw_max": 46.2,
+   "temp_c": 6.7,
+   "elec_total": 45.27,
+   "elec_hp": 40.68
+  },
+  {
+   "date": "2026-11-29",
+   "heat_ch": 95.56,
+   "heat_dhw": 9.94,
+   "run_h": 19.3,
+   "starts": 3,
+   "flow_avg": 44.0,
+   "flow_max": 46.1,
+   "room_avg": 21.1,
+   "ext_avg": 8.0,
+   "dhw_max": 69.7,
+   "temp_c": 9.4,
+   "elec_total": 45.23,
+   "elec_hp": 40.63
+  },
+  {
+   "date": "2026-11-30",
+   "heat_ch": 68.8,
+   "heat_dhw": 5.23,
+   "run_h": 17.8,
+   "starts": 2,
+   "flow_avg": 41.3,
+   "flow_max": 44.8,
+   "room_avg": 21.0,
+   "ext_avg": 9.1,
+   "dhw_max": 46.7,
+   "temp_c": 10.2,
+   "elec_total": 27.64,
+   "elec_hp": 23.05
+  },
+  {
+   "date": "2026-12-01",
+   "heat_ch": 74.73,
+   "heat_dhw": 6.08,
+   "run_h": 17.9,
+   "starts": 2,
+   "flow_avg": 40.4,
+   "flow_max": 42.9,
+   "room_avg": 20.8,
+   "ext_avg": 10.3,
+   "dhw_max": 46.2,
+   "temp_c": null
   }
  ],
  "hourly_heat": [
   {
-   "ch": 0.103,
+   "ch": 0.087,
    "dhw": 0.0
   },
   {
-   "ch": 0.341,
-   "dhw": 0.233
+   "ch": 0.289,
+   "dhw": 0.197
   },
   {
-   "ch": 0.792,
-   "dhw": 0.73
+   "ch": 0.767,
+   "dhw": 0.618
   },
   {
-   "ch": 1.739,
-   "dhw": 0.419
+   "ch": 2.008,
+   "dhw": 0.435
   },
   {
-   "ch": 3.403,
-   "dhw": 0.121
+   "ch": 3.612,
+   "dhw": 0.311
   },
   {
-   "ch": 3.546,
+   "ch": 3.902,
+   "dhw": 0.099
+  },
+  {
+   "ch": 4.11,
+   "dhw": 0.766
+  },
+  {
+   "ch": 4.187,
    "dhw": 0.0
   },
   {
-   "ch": 3.788,
-   "dhw": 0.885
-  },
-  {
-   "ch": 3.871,
+   "ch": 3.67,
    "dhw": 0.0
   },
   {
-   "ch": 3.195,
+   "ch": 3.253,
    "dhw": 0.0
   },
   {
-   "ch": 2.764,
+   "ch": 3.271,
+   "dhw": 0.219
+  },
+  {
+   "ch": 2.877,
+   "dhw": 0.128
+  },
+  {
+   "ch": 2.399,
+   "dhw": 0.403
+  },
+  {
+   "ch": 2.17,
+   "dhw": 0.685
+  },
+  {
+   "ch": 2.389,
+   "dhw": 0.391
+  },
+  {
+   "ch": 2.612,
+   "dhw": 0.054
+  },
+  {
+   "ch": 2.665,
    "dhw": 0.0
   },
   {
-   "ch": 2.742,
-   "dhw": 0.266
-  },
-  {
-   "ch": 2.321,
-   "dhw": 0.156
-  },
-  {
-   "ch": 1.9,
-   "dhw": 0.378
-  },
-  {
-   "ch": 1.706,
-   "dhw": 0.604
-  },
-  {
-   "ch": 1.763,
-   "dhw": 0.474
-  },
-  {
-   "ch": 2.054,
-   "dhw": 0.065
-  },
-  {
-   "ch": 2.098,
+   "ch": 2.941,
    "dhw": 0.0
   },
   {
-   "ch": 2.376,
-   "dhw": 0.0
+   "ch": 2.803,
+   "dhw": 0.179
   },
   {
-   "ch": 2.211,
-   "dhw": 0.217
+   "ch": 2.546,
+   "dhw": 0.18
   },
   {
-   "ch": 1.965,
-   "dhw": 0.215
+   "ch": 2.964,
+   "dhw": 0.361
   },
   {
-   "ch": 2.454,
-   "dhw": 0.432
+   "ch": 1.726,
+   "dhw": 1.048
   },
   {
-   "ch": 1.348,
-   "dhw": 1.057
+   "ch": 0.222,
+   "dhw": 1.218
   },
   {
-   "ch": 0.199,
-   "dhw": 1.025
-  },
-  {
-   "ch": 0.016,
-   "dhw": 0.076
+   "ch": 0.027,
+   "dhw": 0.149
   }
  ],
  "legionella": [
@@ -924,10 +1072,12 @@
   "2026-10-18T02:33",
   "2026-10-25T01:43",
   "2026-11-01T01:36",
-  "2026-11-08T01:49"
+  "2026-11-08T01:49",
+  "2026-11-15T04:39",
+  "2026-11-29T05:36"
  ],
- "cop_heating": 2.96,
- "cop_dhw": 1.83,
- "house_kwh_day": 5.4,
- "fit_halfhours": 1823
+ "cop_heating": 2.81,
+ "cop_dhw": 1.78,
+ "house_kwh_day": 4.6,
+ "fit_halfhours": 2343
 }
