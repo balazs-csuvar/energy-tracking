@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:35",
+ "updated": "2026-12-03T19:33",
  "first": "2026-09-11",
  "last": "2026-12-02T00:54",
  "days": [
@@ -902,7 +902,7 @@
    "room_avg": 20.5,
    "ext_avg": 2.6,
    "dhw_max": 46.3,
-   "temp_c": 3.0,
+   "temp_c": 2.7,
    "elec_total": 68.25,
    "elec_hp": 63.7
   },
@@ -962,7 +962,7 @@
    "room_avg": 20.8,
    "ext_avg": 10.3,
    "dhw_max": 46.2,
-   "temp_c": null,
+   "temp_c": 11.2,
    "elec_total": 31.06,
    "elec_hp": 26.5
   }
