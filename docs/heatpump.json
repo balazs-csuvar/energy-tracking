@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:09",
+ "updated": "2026-12-03T12:35",
  "first": "2026-09-11",
  "last": "2026-12-02T00:54",
  "days": [
@@ -289,7 +289,7 @@
    "dhw_max": 46.0,
    "temp_c": 12.9,
    "elec_total": 20.81,
-   "elec_hp": 16.22
+   "elec_hp": 16.26
   },
   {
    "date": "2026-10-08",
@@ -304,7 +304,7 @@
    "dhw_max": 46.0,
    "temp_c": 10.4,
    "elec_total": 30.51,
-   "elec_hp": 25.92
+   "elec_hp": 25.95
   },
   {
    "date": "2026-10-09",
@@ -319,7 +319,7 @@
    "dhw_max": 46.2,
    "temp_c": 15.3,
    "elec_total": 16.61,
-   "elec_hp": 12.01
+   "elec_hp": 12.05
   },
   {
    "date": "2026-10-10",
@@ -334,7 +334,7 @@
    "dhw_max": 46.1,
    "temp_c": 11.5,
    "elec_total": 27.28,
-   "elec_hp": 22.69
+   "elec_hp": 22.73
   },
   {
    "date": "2026-10-11",
@@ -349,7 +349,7 @@
    "dhw_max": 68.3,
    "temp_c": 11.2,
    "elec_total": 33.3,
-   "elec_hp": 28.71
+   "elec_hp": 28.74
   },
   {
    "date": "2026-10-12",
@@ -364,7 +364,7 @@
    "dhw_max": 46.3,
    "temp_c": 14.7,
    "elec_total": 18.81,
-   "elec_hp": 14.22
+   "elec_hp": 14.25
   },
   {
    "date": "2026-10-13",
@@ -379,7 +379,7 @@
    "dhw_max": 46.6,
    "temp_c": 16.8,
    "elec_total": 16.22,
-   "elec_hp": 11.63
+   "elec_hp": 11.66
   },
   {
    "date": "2026-10-14",
@@ -394,7 +394,7 @@
    "dhw_max": 46.6,
    "temp_c": 13.9,
    "elec_total": 20.44,
-   "elec_hp": 15.85
+   "elec_hp": 15.88
   },
   {
    "date": "2026-10-15",
@@ -409,7 +409,7 @@
    "dhw_max": 46.4,
    "temp_c": 17.2,
    "elec_total": 13.66,
-   "elec_hp": 9.07
+   "elec_hp": 9.11
   },
   {
    "date": "2026-10-16",
@@ -424,7 +424,7 @@
    "dhw_max": 46.4,
    "temp_c": 12.9,
    "elec_total": 26.13,
-   "elec_hp": 21.54
+   "elec_hp": 21.57
   },
   {
    "date": "2026-10-17",
@@ -439,7 +439,7 @@
    "dhw_max": 46.3,
    "temp_c": 9.4,
    "elec_total": 34.89,
-   "elec_hp": 30.3
+   "elec_hp": 30.33
   },
   {
    "date": "2026-10-18",
@@ -454,7 +454,7 @@
    "dhw_max": 70.4,
    "temp_c": 9.8,
    "elec_total": 39.11,
-   "elec_hp": 34.52
+   "elec_hp": 34.55
   },
   {
    "date": "2026-10-19",
@@ -469,7 +469,7 @@
    "dhw_max": 46.7,
    "temp_c": 10.5,
    "elec_total": 28.07,
-   "elec_hp": 23.48
+   "elec_hp": 23.51
   },
   {
    "date": "2026-10-20",
@@ -484,7 +484,7 @@
    "dhw_max": 46.6,
    "temp_c": 11.6,
    "elec_total": 26.58,
-   "elec_hp": 21.99
+   "elec_hp": 22.02
   },
   {
    "date": "2026-10-21",
@@ -499,7 +499,7 @@
    "dhw_max": 46.1,
    "temp_c": 9.7,
    "elec_total": 36.27,
-   "elec_hp": 31.68
+   "elec_hp": 31.71
   },
   {
    "date": "2026-10-22",
@@ -514,7 +514,7 @@
    "dhw_max": 46.2,
    "temp_c": 11.1,
    "elec_total": 27.67,
-   "elec_hp": 23.07
+   "elec_hp": 23.11
   },
   {
    "date": "2026-10-23",
@@ -529,7 +529,7 @@
    "dhw_max": 46.2,
    "temp_c": 10.2,
    "elec_total": 36.75,
-   "elec_hp": 32.16
+   "elec_hp": 32.19
   },
   {
    "date": "2026-10-24",
@@ -544,7 +544,7 @@
    "dhw_max": 46.3,
    "temp_c": 10.4,
    "elec_total": 33.52,
-   "elec_hp": 28.93
+   "elec_hp": 28.96
   },
   {
    "date": "2026-10-25",
@@ -559,7 +559,7 @@
    "dhw_max": 68.4,
    "temp_c": 10.5,
    "elec_total": 36.71,
-   "elec_hp": 32.12
+   "elec_hp": 32.15
   },
   {
    "date": "2026-10-28",
@@ -574,7 +574,7 @@
    "dhw_max": 46.1,
    "temp_c": 11.2,
    "elec_total": 27.31,
-   "elec_hp": 22.71
+   "elec_hp": 22.75
   },
   {
    "date": "2026-10-29",
@@ -589,7 +589,7 @@
    "dhw_max": 46.1,
    "temp_c": 11.7,
    "elec_total": 17.85,
-   "elec_hp": 13.26
+   "elec_hp": 13.29
   },
   {
    "date": "2026-10-30",
@@ -604,7 +604,7 @@
    "dhw_max": 46.7,
    "temp_c": 10.8,
    "elec_total": 30.3,
-   "elec_hp": 25.71
+   "elec_hp": 25.75
   },
   {
    "date": "2026-10-31",
@@ -619,7 +619,7 @@
    "dhw_max": 46.5,
    "temp_c": 9.7,
    "elec_total": 31.15,
-   "elec_hp": 26.56
+   "elec_hp": 26.59
   },
   {
    "date": "2026-11-01",
@@ -634,7 +634,7 @@
    "dhw_max": 69.7,
    "temp_c": 8.2,
    "elec_total": 33.41,
-   "elec_hp": 28.82
+   "elec_hp": 28.85
   },
   {
    "date": "2026-11-02",
@@ -649,7 +649,7 @@
    "dhw_max": 46.5,
    "temp_c": 9.3,
    "elec_total": 36.97,
-   "elec_hp": 32.38
+   "elec_hp": 32.41
   },
   {
    "date": "2026-11-03",
@@ -664,7 +664,7 @@
    "dhw_max": 46.2,
    "temp_c": 9.4,
    "elec_total": 30.99,
-   "elec_hp": 26.4
+   "elec_hp": 26.43
   },
   {
    "date": "2026-11-04",
@@ -679,7 +679,7 @@
    "dhw_max": 46.2,
    "temp_c": 8.9,
    "elec_total": 40.3,
-   "elec_hp": 35.71
+   "elec_hp": 35.74
   },
   {
    "date": "2026-11-05",
@@ -694,7 +694,7 @@
    "dhw_max": 46.1,
    "temp_c": 8.6,
    "elec_total": 36.87,
-   "elec_hp": 32.28
+   "elec_hp": 32.32
   },
   {
    "date": "2026-11-06",
@@ -709,7 +709,7 @@
    "dhw_max": 46.1,
    "temp_c": 7.7,
    "elec_total": 38.46,
-   "elec_hp": 33.87
+   "elec_hp": 33.9
   },
   {
    "date": "2026-11-07",
@@ -724,7 +724,7 @@
    "dhw_max": 46.1,
    "temp_c": 6.1,
    "elec_total": 49.14,
-   "elec_hp": 44.55
+   "elec_hp": 44.59
   },
   {
    "date": "2026-11-08",
@@ -739,7 +739,7 @@
    "dhw_max": 63.7,
    "temp_c": 6.3,
    "elec_total": 42.79,
-   "elec_hp": 38.19
+   "elec_hp": 38.23
   },
   {
    "date": "2026-11-09",
@@ -754,7 +754,7 @@
    "dhw_max": 46.4,
    "temp_c": 6.0,
    "elec_total": 47.57,
-   "elec_hp": 42.98
+   "elec_hp": 43.02
   },
   {
    "date": "2026-11-10",
@@ -769,7 +769,7 @@
    "dhw_max": 46.3,
    "temp_c": 7.0,
    "elec_total": 41.79,
-   "elec_hp": 37.19
+   "elec_hp": 37.23
   },
   {
    "date": "2026-11-11",
@@ -784,7 +784,7 @@
    "dhw_max": 46.1,
    "temp_c": 8.2,
    "elec_total": 34.94,
-   "elec_hp": 30.34
+   "elec_hp": 30.38
   },
   {
    "date": "2026-11-12",
@@ -799,7 +799,7 @@
    "dhw_max": 46.2,
    "temp_c": 5.2,
    "elec_total": 46.39,
-   "elec_hp": 41.8
+   "elec_hp": 41.83
   },
   {
    "date": "2026-11-13",
@@ -814,7 +814,7 @@
    "dhw_max": 46.2,
    "temp_c": 2.6,
    "elec_total": 63.15,
-   "elec_hp": 58.56
+   "elec_hp": 58.59
   },
   {
    "date": "2026-11-14",
@@ -829,7 +829,7 @@
    "dhw_max": 46.0,
    "temp_c": 3.2,
    "elec_total": 68.57,
-   "elec_hp": 63.98
+   "elec_hp": 64.02
   },
   {
    "date": "2026-11-15",
@@ -844,7 +844,7 @@
    "dhw_max": 70.1,
    "temp_c": 6.8,
    "elec_total": 56.6,
-   "elec_hp": 52.0
+   "elec_hp": 52.04
   },
   {
    "date": "2026-11-16",
@@ -859,7 +859,7 @@
    "dhw_max": 46.3,
    "temp_c": 5.3,
    "elec_total": 56.34,
-   "elec_hp": 51.74
+   "elec_hp": 51.78
   },
   {
    "date": "2026-11-18",
@@ -874,7 +874,7 @@
    "dhw_max": 46.2,
    "temp_c": 9.7,
    "elec_total": 31.94,
-   "elec_hp": 27.35
+   "elec_hp": 27.39
   },
   {
    "date": "2026-11-26",
@@ -889,7 +889,7 @@
    "dhw_max": 46.0,
    "temp_c": 3.8,
    "elec_total": 61.67,
-   "elec_hp": 57.08
+   "elec_hp": 57.11
   },
   {
    "date": "2026-11-27",
@@ -904,7 +904,7 @@
    "dhw_max": 46.3,
    "temp_c": 3.0,
    "elec_total": 68.25,
-   "elec_hp": 63.66
+   "elec_hp": 63.7
   },
   {
    "date": "2026-11-28",
@@ -919,7 +919,7 @@
    "dhw_max": 46.2,
    "temp_c": 6.7,
    "elec_total": 45.27,
-   "elec_hp": 40.68
+   "elec_hp": 40.71
   },
   {
    "date": "2026-11-29",
@@ -934,7 +934,7 @@
    "dhw_max": 69.7,
    "temp_c": 9.4,
    "elec_total": 45.23,
-   "elec_hp": 40.63
+   "elec_hp": 40.67
   },
   {
    "date": "2026-11-30",
@@ -949,7 +949,7 @@
    "dhw_max": 46.7,
    "temp_c": 10.2,
    "elec_total": 27.64,
-   "elec_hp": 23.05
+   "elec_hp": 23.08
   },
   {
    "date": "2026-12-01",
@@ -962,7 +962,9 @@
    "room_avg": 20.8,
    "ext_avg": 10.3,
    "dhw_max": 46.2,
-   "temp_c": null
+   "temp_c": null,
+   "elec_total": 31.06,
+   "elec_hp": 26.5
   }
  ],
  "hourly_heat": [
@@ -1076,8 +1078,8 @@
   "2026-11-15T04:39",
   "2026-11-29T05:36"
  ],
- "cop_heating": 2.81,
+ "cop_heating": 2.82,
  "cop_dhw": 1.78,
  "house_kwh_day": 4.6,
- "fit_halfhours": 2343
+ "fit_halfhours": 2391
 }
