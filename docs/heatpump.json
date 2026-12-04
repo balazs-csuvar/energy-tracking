@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:33",
+ "updated": "2026-12-04T19:03",
  "first": "2026-09-11",
  "last": "2026-12-02T00:54",
  "days": [
@@ -304,7 +304,7 @@
    "dhw_max": 46.0,
    "temp_c": 10.4,
    "elec_total": 30.51,
-   "elec_hp": 25.95
+   "elec_hp": 25.96
   },
   {
    "date": "2026-10-09",
@@ -349,7 +349,7 @@
    "dhw_max": 68.3,
    "temp_c": 11.2,
    "elec_total": 33.3,
-   "elec_hp": 28.74
+   "elec_hp": 28.75
   },
   {
    "date": "2026-10-12",
@@ -364,7 +364,7 @@
    "dhw_max": 46.3,
    "temp_c": 14.7,
    "elec_total": 18.81,
-   "elec_hp": 14.25
+   "elec_hp": 14.26
   },
   {
    "date": "2026-10-13",
@@ -439,7 +439,7 @@
    "dhw_max": 46.3,
    "temp_c": 9.4,
    "elec_total": 34.89,
-   "elec_hp": 30.33
+   "elec_hp": 30.34
   },
   {
    "date": "2026-10-18",
@@ -454,7 +454,7 @@
    "dhw_max": 70.4,
    "temp_c": 9.8,
    "elec_total": 39.11,
-   "elec_hp": 34.55
+   "elec_hp": 34.56
   },
   {
    "date": "2026-10-19",
@@ -469,7 +469,7 @@
    "dhw_max": 46.7,
    "temp_c": 10.5,
    "elec_total": 28.07,
-   "elec_hp": 23.51
+   "elec_hp": 23.52
   },
   {
    "date": "2026-10-20",
@@ -589,7 +589,7 @@
    "dhw_max": 46.1,
    "temp_c": 11.7,
    "elec_total": 17.85,
-   "elec_hp": 13.29
+   "elec_hp": 13.3
   },
   {
    "date": "2026-10-30",
@@ -634,7 +634,7 @@
    "dhw_max": 69.7,
    "temp_c": 8.2,
    "elec_total": 33.41,
-   "elec_hp": 28.85
+   "elec_hp": 28.86
   },
   {
    "date": "2026-11-02",
@@ -917,7 +917,7 @@
    "room_avg": 20.5,
    "ext_avg": 6.1,
    "dhw_max": 46.2,
-   "temp_c": 6.7,
+   "temp_c": 6.9,
    "elec_total": 45.27,
    "elec_hp": 40.71
   },
@@ -1081,5 +1081,5 @@
  "cop_heating": 2.82,
  "cop_dhw": 1.78,
  "house_kwh_day": 4.6,
- "fit_halfhours": 2391
+ "fit_halfhours": 2392
 }
